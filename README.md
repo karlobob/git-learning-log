@@ -1,13 +1,25 @@
 <img src="https://cdn.prod.website-files.com/677c400686e724409a5a7409/6790ad949cf622dc8dcd9fe4_nextwork-logo-leather.svg" alt="NextWork" width="300" />
 
-# Learn Git Fundamentals
-
-**Project Link:** [View Project](https://nextwork.ai/projects/8bf3bcb5-a70d-418a-9c76-251365f69028)
+# Git Learning Log
 
 **Author:** karlobob
 **Email:** karlo.jagape@gmail.com
 
+**Projects:**
+- [Project 1: Learn Git Fundamentals](https://nextwork.ai/projects/8bf3bcb5-a70d-418a-9c76-251365f69028)
+- [Project 2: Git Pull Requests and Merging](https://nextwork.ai/projects/3ac00a14-cbfc-476a-9a2f-2d9b678880b9)
+
 ---
+
+This repository documents two sequential NextWork Git learning projects. The first project focused on local Git fundamentals—commits, branches, merge conflicts, and pushing to GitHub. The second project built on that foundation to practice GitHub collaboration with Issues, Pull Requests, and merge strategies. Related files in this repo include [`learning-log.md`](learning-log.md) and [`.github/pull_request_template.md`](.github/pull_request_template.md).
+
+## Table of Contents
+
+- [Project 1: Learn Git Fundamentals](#project-1-learn-git-fundamentals)
+- [Project 2: Git Pull Requests and Merging](#project-2-git-pull-requests-and-merging)
+- [Reflections and Key Takeaways](#reflections-and-key-takeaways)
+
+# Project 1: Learn Git Fundamentals
 
 ![Image](https://nextwork.ai/heartfelt_purple_agile_spider/uploads/8bf3bcb5-a70d-418a-9c76-251365f69028_l5jsusg6)
 
@@ -99,7 +111,75 @@ I ran git push to push my local changes to the remote repository. I needed to se
 
 In this project extension, I used the commands git push to push my README.md to the remote repository.
 
-## Reflections and Key Takeaways
+# Project 2: Git Pull Requests and Merging
+
+![Image](https://nextwork.ai/heartfelt_purple_agile_spider/uploads/3ac00a14-cbfc-476a-9a2f-2d9b678880b9_hh6gr5ka)
+
+## Project Overview: Collaborating with Pull Requests
+
+### What this project is about
+
+In this project, I'm using git to collaborate on the repo and I will be creating pull request and merging update into the existing repo.
+
+## Planning Work with GitHub Issues
+
+### Syncing the repo and creating an Issue
+
+In this step, I'm syncing all the changes from remote repo and creating GitHub issue so that I can assign the issue to myself and understand how it works.
+
+![Image](https://nextwork.ai/heartfelt_purple_agile_spider/uploads/3ac00a14-cbfc-476a-9a2f-2d9b678880b9_uqfpmygx)
+
+### Issue number and planned feature
+
+My Issue number is #1 and it plans to add a section with helpful Git learning resources including links to documentation and tutorials.
+
+## Building a Feature Branch and Opening a Pull Request
+
+### Creating the branch and PR
+
+In this step, I'm creating a feature branch named after my Issue. Add a Resources section to your learning log, then commit and push. Open a Pull Request that links back to your Issue.
+
+![Image](https://nextwork.ai/heartfelt_purple_agile_spider/uploads/3ac00a14-cbfc-476a-9a2f-2d9b678880b9_680ahudm)
+
+### Linking the PR to the Issue
+
+I added resource section to my PR body.
+
+## Merging with a Merge Commit and Syncing Locally
+
+### Merging and pulling changes
+
+In this step, I'm merging Pull Request on GitHub and watch Issue #1 auto-close. I will also can sync my local main branch with the remote so your machine is up to date and delete the feature branch locally and on GitHub to keep things tidy.
+
+![Image](https://nextwork.ai/heartfelt_purple_agile_spider/uploads/3ac00a14-cbfc-476a-9a2f-2d9b678880b9_hh6gr5ka)
+
+### Merge strategy and auto-closing the Issue
+
+I merged using git merge --no-ff behind the scenes. It creates a special merge commit that ties the feature branch history into main.
+
+The benefit is full traceability. Anyone reading the log can see exactly which commits came from which branch. After that merge Issue #1 was automatically closed.
+
+## Squash Merging a Second Feature Branch
+
+### Creating the second Issue and branch
+
+In this step, I'm creating a second GitHub Issue for your next feature, build a feature branch with multiple small commits and open a Pull Request, squash merge it, and observe the difference in your git log.
+
+![Image](https://nextwork.ai/heartfelt_purple_agile_spider/uploads/3ac00a14-cbfc-476a-9a2f-2d9b678880b9_lwk6giz0)
+
+![Image](https://nextwork.ai/heartfelt_purple_agile_spider/uploads/3ac00a14-cbfc-476a-9a2f-2d9b678880b9_0vuuamlc)
+
+## Adding a Pull Request Template for Every Future PR
+
+![Image](https://nextwork.ai/heartfelt_purple_agile_spider/uploads/3ac00a14-cbfc-476a-9a2f-2d9b678880b9_03nvz0yg)
+
+### Why the template must live on the default branch
+
+In this project extension, I learned that the template must be on the default branch because GitHub only scans the default branch to automatically load and render PR templates when a new Pull Request is opened.
+
+# Reflections and Key Takeaways
+
+## Project 1
 
 ### Tools and concepts mastered
 
@@ -113,6 +193,20 @@ This project took me approximately 30 minutes. The most challenging part was res
 
 I did this project today to learn how to track a real file over time using commit, create a branch, resolve merge conflict, and push local repository to a remote GitHub. Another skills I want to learn are undo, recovery and debugging.
 
+## Project 2
+
+### Tools and concepts learned
+
+The key tools I used include Git and Cursor. Key concepts I learnt include feature branches, Pull Requests, issue linking, branch deletion and pull request templates.
+
+### Time and challenges
+
+This project took me approximately 45mins. The most challenging part was the adding the features branches and then along the way I was able to get familiar with the git checkout command that would make it easy to check.
+
+### Final thoughts
+
+I did this project today to learn how to collaborate safely on code using feature branches and pull requests, while automating issue tracking on GitHub. Another skill I want to learn is Git Branching and Rebasing.
+
 ---
 
-*Built with [NextWork](https://nextwork.ai) - [View this project](https://nextwork.ai/projects/8bf3bcb5-a70d-418a-9c76-251365f69028)*
+*Built with [NextWork](https://nextwork.ai) — [Project 1: Learn Git Fundamentals](https://nextwork.ai/projects/8bf3bcb5-a70d-418a-9c76-251365f69028) · [Project 2: Git Pull Requests and Merging](https://nextwork.ai/projects/3ac00a14-cbfc-476a-9a2f-2d9b678880b9)*
